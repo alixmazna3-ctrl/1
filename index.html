@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم الذوق الرفيع</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Cairo", sans-serif;
+      background: #f7f7f7;
+    }
+
+    header {
+      background: #d32f2f;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .menu-title {
+      text-align: center;
+      font-size: 22px;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .menu-item {
+      background: #fff;
+      padding: 15px;
+      margin-bottom: 12px;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .menu-item span {
+      font-size: 18px;
+    }
+
+    .price {
+      color: #d32f2f;
+      font-weight: bold;
+    }
+
+    .toggle-btn {
+      display: block;
+      background: #d32f2f;
+      color: #fff;
+      padding: 12px;
+      width: 90%;
+      margin: 20px auto;
+      border: none;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 25px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>مطعم الذوق الرفيع</header>
+
+  <button class="toggle-btn" onclick="toggleMenu()">إظهار / إخفاء قائمة الطعام</button>
+
+  <div class="container" id="menu">
+
+    <div class="menu-title">قائمة الطعام</div>
+
+    <div class="menu-item">
+      <span>شاورما دجاج</span>
+      <span class="price">6000 ل.س</span>
+    </div>
+
+    <div class="menu-item">
+      <span>برغر لحم</span>
+      <span class="price">9000 ل.س</span>
+    </div>
+
+    <div class="menu-item">
+      <span>بيتزا مارجريتا</span>
+      <span class="price">12000 ل.س</span>
+    </div>
+
+    <div class="menu-item">
+      <span>فروج مشوي</span>
+      <span class="price">25000 ل.س</span>
+    </div>
+
+    <div class="menu-item">
+      <span>بطاطا مقلية</span>
+      <span class="price">4000 ل.س</span>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2025 جميع الحقوق محفوظة — مطعم الذوق الرفيع
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("menu");
+      menu.style.display = menu.style.display === "none" ? "block" : "none";
+    }
+  </script>
+
+</body>
+</html>
